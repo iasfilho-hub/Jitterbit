@@ -201,9 +201,14 @@ A API pode ser testada utilizando:
 
 ---
 
+# Documentação
+
+https://jitterbit.docs.buildwithfern.com/jitterbit/login-user
+
+---
+
 # 📌 Melhorias futuras
 
-- Documentação com Swagger
 - Validação de dados
 - Paginação de pedidos
 - Logs estruturados
